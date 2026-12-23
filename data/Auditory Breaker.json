@@ -1,0 +1,27 @@
+{
+    "id": 51791710,
+    "name": "Auditory Breaker",
+    "author": "Lazerblitz",
+    "creators": ["Lazerblitz"],
+    "verifier": "Syrup",
+    "verification": "https://youtu.be/Mezva2dXJvk?is=eOjQZUVQgM8jdeFx",
+    "percentToQualify": "68",
+    "password": "none",
+    "records": [
+        {
+            "user": "Sklork",
+            "link": "https://www.youtube.com/watch?v=JB-2xlxBvy8",
+            "percent": 100
+        },
+              {
+            "user": "tyuu6ihn",
+            "link": "https://www.youtube.com/watch?v=lheoI4xzwhc&t=8s",
+            "percent": 100
+        },
+                 {
+            "user": "aqwav",
+            "link": "https://www.youtube.com/watch?v=02IYlD_Eqb8",
+            "percent": 100
+        }   
+    ]
+}
