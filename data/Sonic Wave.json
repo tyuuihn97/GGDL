@@ -1,0 +1,22 @@
+{
+    "id": 26681070,
+    "name": "Sonic Wave",
+    "author": "LSunix",
+    "creators": ["Cyclic"],
+    "verifier": "Sklork",
+    "verification": "https://www.youtube.com/watch?v=zRU9cBsJOVg&t=2s",
+    "percentToQualify": "65",
+    "password": "none",
+    "records": [
+              {
+            "user": "tyuu6ihn",
+            "link": "https://www.youtube.com/watch?v=4EwZq62wu4s&t=7s",
+            "percent": 100,
+        },
+                 {
+            "user": "aqwav",
+            "link": "https://www.youtube.com/watch?v=4EwZq62wu4s&t=7s",
+            "percent": 100,
+        }   
+    ]
+}
