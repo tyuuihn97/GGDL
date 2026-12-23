@@ -1,0 +1,42 @@
+{
+    "id": 10565740,
+    "name": "Bloodbath",
+    "author": "Riot",
+    "creators": ["Michigun"],
+    "verifier": "Sklork",
+    "verification": "https://www.youtube.com/watch?v=AmjY0QrkC7s",
+    "percentToQualify": "68",
+    "password": "none",
+    "records": [
+              {
+            "user": "tyuu6ihn",
+            "link": "https://www.youtube.com/watch?v=N3BEZ_s8B4A&t=3s",
+            "percent": 100
+        },
+        {
+            "user": "aqwav",
+            "link": "https://www.youtube.com/watch?v=N3BEZ_s8B4A&t=3s",
+            "percent": 100
+        },
+        {
+            "user": "harrison",
+            "link": "https://www.youtube.com/watch?v=xlBrUTbEghk",
+            "percent": 100
+        },
+        {
+            "user": "syrup",
+            "link": "https://www.youtube.com/watch?v=N3BEZ_s8B4A&t=3s",
+            "percent": 100
+        },
+        {
+            "user": "Hyacinth",
+            "link": "https://www.youtube.com/watch?v=N3BEZ_s8B4A&t=3s",
+            "percent": 95
+        },
+        {
+            "user": "Celeste",
+            "link": "https://www.youtube.com/watch?v=N3BEZ_s8B4A&t=3s",
+            "percent": 77
+        },
+    ]
+}
